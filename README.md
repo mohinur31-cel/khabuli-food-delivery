@@ -1,53 +1,79 @@
-# khabuli (খাবুলি) — Food delivery for Boraigram & Ahmedpur, Natore
+# 🍔 Khabuli — Local Food Delivery
 
-A mobile-first, bilingual (English / বাংলা) food delivery website for customers in
-Boraigram and Ahmedpur, Natore, Bangladesh. Customers can browse local restaurants, search
-and filter dishes, build a cart, and send the order to the shop on **WhatsApp**. Payment is
-cash on delivery. You don't need any paid APIs, a backend or a database.
+A mobile-first food delivery website serving Boraigram and Ahmedpur, Natore, Bangladesh.
 
-## Features
-- Responsive layout for Android, iPhone, tablet and desktop
-- English ⇄ বাংলা toggle for all text, dish names and prices (৳ with Bengali digits)
-- Delivery-area picker (Boraigram, Ahmedpur, nearby villages), which filters restaurants
-- Restaurant cards, a food menu with photos, search and category filters
-- Add to cart with + / − quantity controls; the cart is saved in the browser
-- Checkout with name, Bangladeshi mobile number validation, area and address
-- Sends the order as a pre-filled WhatsApp message to your number
+## 🌐 Live Demo
 
-## Tech
-Plain **HTML + CSS + JavaScript**. There is no framework and no build step. The fonts are
-Baloo Da 2 and Hind Siliguri from Google Fonts (free). Images live in `img/`. When the site runs
-on Netlify, the images are served through the Netlify Image CDN as resized WebP.
+[Visit Khabuli Website](https://khabuli-food-delivery.netlify.app)
 
-## Project structure
+## 📸 Website Preview
+
+![Khabuli Food Delivery Website](img/website-preview.png)
+
+## 📖 About the Project
+
+Khabuli is a local food delivery platform designed to connect customers with nearby restaurants in Boraigram and Ahmedpur.
+
+Customers can explore food items, search for dishes, add items to their cart, and place orders through WhatsApp.
+
+## ✨ Features
+
+- Responsive design for mobile and desktop
+- English and Bangla interface
+- Restaurant and food listings
+- Food search and category filtering
+- Shopping cart
+- Quantity management
+- Customer checkout form
+- WhatsApp order integration
+- Local delivery area selection
+
+## 🛠️ Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+- Netlify
+- GitHub
+
+## 📍 Service Areas
+
+- Boraigram, Natore
+- Ahmedpur, Natore
+
+## 🚀 Getting Started
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/mohinur31-cel/khabuli-food-delivery.git
+   ```
+
+2. Open the project folder in VS Code.
+
+3. Open `index.html` in your browser or use Live Server.
+
+## 📂 Project Structure
+
+```text
+khabuli-food-delivery/
+├── css/
+├── img/
+├── js/
+├── index.html
+├── netlify.toml
+└── README.md
 ```
-index.html      → page layout
-css/style.css   → all styles (colours at the top in :root)
-js/data.js      → ✏️ EDIT THIS: WhatsApp number, areas, restaurants, foods, translations
-js/app.js       → app logic (rendering, search, cart, checkout, WhatsApp)
-img/            → food photos
-netlify.toml    → hosting config (static, no build)
-```
 
-## Run it in VS Code
-1. Install **VS Code** and open this folder (`File → Open Folder…`).
-2. Install the **Live Server** extension (by Ritwick Dey) from the Extensions panel.
-3. Right-click `index.html` → **Open with Live Server**. The site opens at
-   `http://127.0.0.1:5500` and reloads each time you save.
-4. To test on your phone, connect it to the same Wi-Fi and open
-   `http://<your-computer-IP>:5500`.
+## 🔮 Future Improvements
 
-You can also double-click `index.html` to open it directly in a browser.
+- Admin dashboard
+- Restaurant management panel
+- Delivery rider dashboard
+- Online payment integration
+- Order tracking
+- Database integration
 
-## Common edits (all in `js/data.js`)
-- **WhatsApp number:** `CONFIG.whatsappNumber`. Use the country code with digits only, e.g. `8801712345678`.
-- **Delivery fee per area:** `AREAS[].fee`
-- **Add a restaurant:** copy one object in `RESTAURANTS`, give it a new unique `id`, and list the areas it serves.
-- **Add a dish:** copy one object in `FOODS`. Set `restaurant` to the restaurant `id` and `category` to a category `id`.
-- **New photo:** put the file in `img/` and set `image: "img/your-file.jpg"`.
-- **Brand colours:** the `:root` variables at the top of `css/style.css`.
+## 👨‍💻 Developer
 
-> The restaurants and dishes included are fictional samples. Replace them with your real partner shops.
-
-## Deploy
-The site is hosted on Netlify as a static site (`publish = "."`). Push to the repo and it deploys.
+Developed as a local food delivery website project for Natore, Bangladesh.
